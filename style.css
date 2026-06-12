@@ -1,0 +1,25 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: "jost";
+}
+section {
+  width: 100%;
+  height: 100vh;
+  place-items: center;
+  display: grid;
+  text-align: center;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url("https://www.pickeringtoyota.com/images/gr-supra-2023/toyota-2023-supra-3.0-premium-a91-mt-edition-matte-white-l.webp");
+
+  background-attachment: fixed;
+}
+h2 {
+  font-size: 64px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+  text-shadow: 2px 2px 5px black;
+}
